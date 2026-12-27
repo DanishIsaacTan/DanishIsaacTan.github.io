@@ -14,7 +14,7 @@ This project presents the key information and insights gained from Industry Talk
 
 ## Poster
 
-![Industry Talk Poster](Screenshot_27-12-2026_21171_)
+![Industry Talk Poster](Screenshot_27-12-2026_21171_.jpeg)
 
 ## About the Talk
 
