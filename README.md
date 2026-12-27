@@ -22,7 +22,7 @@ projects, technical skills and learning journey.
 ## My Work
 
 ### 1. Industry Talk
-[Explore Project](./Assignment 2: Poster/README.md)
+[Explore Project](./Assignment%202%3A%20Poster/README.md)
 
 ### 2. Design Thinking
 [Explore Project](./Design_Thinking/README.md)
