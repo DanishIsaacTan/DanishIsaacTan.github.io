@@ -33,12 +33,12 @@ Collaborated with group members to complete the TIS Assignment 1, which involved
 
 ## Gallery
 Event photographs and assignment materials.
-![Photo 1](1797347852530.jpeg)
-![Photo 2](1797347852938.jpeg)
+![Photo 1](1797347852530.jpg)
+![Photo 2](1797347852938.jpg)
 
 ## Final Video
 ### Watch Our NALI 2026 Video
 (https://lnkd.in/gMRuppMH)
-![Photo 3](1797349178098.jpeg)
+![Photo 3](1797349178098.jpg)
 
 
