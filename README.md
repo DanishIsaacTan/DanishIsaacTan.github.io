@@ -21,17 +21,21 @@ projects, technical skills and learning journey.
 
 ## My Work
 
-### 1. Industry Talk
+### 1. Assignment 2: Poster
 [Explore Project](./Assignment%202%3A%20Poster/README.md)
 
 ### 2. Design Thinking
-[Explore Project](./Design_Thinking/README.md)
+[Explore Project](./Design%20Thinking/README.md)
 
 ### 3. PC Assembly
-[Explore Project](./PC-Assembly/README.md)
+[Explore Project](./PC%20Assembly/README.md)
 
-### 4. Poster
-[Explore Project](./Poster/README.md)
+### 4. Assignment 1: NALI
+[Explore Project](./Assignment%201%3A%20NALI/README.md)
+
+### 4. Assignment 4: Newsletter
+[Explore Project](./Assignment%204%3A%20Newsletter/README.md)
+
 
 ---
 
