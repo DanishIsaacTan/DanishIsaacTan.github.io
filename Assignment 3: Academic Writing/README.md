@@ -16,9 +16,9 @@ As a first-year Computer Science student, this talk expanded my understanding of
 
 ## Academic Writing
 
-![Academic Writing 1](Screenshot_31-12-2026_16356_.jpg)
-![Academic Writing 2](Screenshot_31-12-2026_163523_.jpg)
-![Academic Writing 3](Screenshot_31-12-2026_163534_.jpg)
+![Academic Writing 1](Screenshot_31-12-2026_16356_.jpeg)
+![Academic Writing 2](Screenshot_31-12-2026_163523_.jpeg)
+![Academic Writing 3](Screenshot_31-12-2026_163534_.jpeg)
 
 ## About the Talk
 
