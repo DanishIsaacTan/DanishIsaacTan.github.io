@@ -27,13 +27,16 @@ projects, technical skills and learning journey.
 ### 2. Assignment 2: Poster
 [Explore Project](./Assignment%202%3A%20Poster/README.md)
 
-### 3. Assignment 4: Newsletter
+### 3. Assignment 3: Academic Writing
+[Explore Project](./Assignment%203%3A%20Academic%20Writing/README.md)
+
+### 4. Assignment 4: Newsletter
 [Explore Project](./Assignment%204%3A%20Newsletter/README.md)
 
-### 4. PC Assembly
+### 5. PC Assembly
 [Explore Project](./PC%20Assembly/README.md)
 
-### 5. Design Thinking
+### 6. Design Thinking
 [Explore Project](./Design%20Thinking/README.md)
 
 
